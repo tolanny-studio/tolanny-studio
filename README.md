@@ -1,19 +1,34 @@
-# Hi there, I'm Taoheed! 👋
+Hi there, I'm Taoheed! 👋
 
 https://avatars.githubusercontent.com/u/217747832?v=4
 
+
+
 ## About Me 🚀
 
-I'm a passionate web developer with experience in React, NextJS, Node, and Python. I love tackling complex problems, learning new skills, and collaborating with diverse teams to create innovative solutions.
+I'm an aspiring AI Engineer and Full-Stack Developer passionate about building useful software, solving problems, and exploring the possibilities of Artificial Intelligence.
 
-- 🌱 Currently: Learning generative AI.
-- 🎓 Graduate: ALX Software Engineering Programme in Front-End Web Development
-- 🔭 Working on: Generative AI
-- 🌍 Languages: JavaScript and Python.
-- 📫 How to reach me: hellotolannystudio@gmail.com
-- ⚡ Fun fact: Tech enthusiast, easy-going, and pleasant to be with.
+My journey in software engineering started with frontend development, and I'm currently expanding my skills across backend development and Generative AI.
 
-## My Skills 🧠
+
+🌱 Currently Learning: Generative AI, TypeScript, React and Django.
+
+🎓 Education: ALX Software Engineering Programme – Front-End Web Development.
+
+🔭 Working Towards: Building AI-powered applications and full-stack solutions.
+
+💻 Languages: Python, JavaScript and TypeScript.
+
+⚙️ Backend: Django and Django REST Framework.
+
+🎨 Frontend: HTML, CSS, React and TypeScript.
+
+📫 Reach Me: hellotolannystudio@gmail.com
+
+⚡ Fun Fact: I enjoy learning how things work, breaking down complex problems, and turning ideas into practical solutions.
+
+
+## My Tech Stack 🧠
 
 ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -23,3 +38,4 @@ I'm a passionate web developer with experience in React, NextJS, Node, and Pytho
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
 
 
+Always learning. Always building. Always improving. 🚀
