@@ -37,11 +37,5 @@ My journey in software engineering started with frontend development, and I'm cu
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
 
-## My GitHub Statistics 📊
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tolanny-studio&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tolanny-studio&layout=compact&theme=tokyonight)
-
 
 Always learning. Always building. Always improving. 🚀
