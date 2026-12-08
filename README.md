@@ -37,5 +37,29 @@ My journey in software engineering started with frontend development, and I'm cu
 ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
 
+Featured Projects 🚀
+
+📈 QtechAI – Stock Price Simulator
+
+A responsive stock ticker application built with HTML, CSS, and TypeScript. It simulates stock price movements by generating random prices at regular intervals, with visual indicators showing whether prices are increasing, decreasing, or remaining unchanged.
+
+Key Features:
+
+Dynamic stock price generation.
+
+Automatic price updates every 5 seconds.
+
+Live clock display.
+
+Visual price movement indicators.
+
+Responsive user interface.
+
+Built With: HTML | CSS | TypeScript | Vite
+
+🔗 Live Demo: [View Application](https://manual-stock-ticker.vercel.app/)
+
+💻 Source Code: [View Repository](https://github.com/tolanny-studio/manual-stock-ticker)
+
 
 Always learning. Always building. Always improving. 🚀
