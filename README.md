@@ -78,9 +78,11 @@ Responsive interface.
 
 Built With: React | TypeScript | Tailwind CSS | Node.js | Express | MongoDB | Mongoose
 
-🔗 Live Demo: View Tasky
+🔗 Live Demo: [View Tasky](https://tasky-theta-seven.vercel.app/)
 
-💻 Source Code: View Repository
+💻 Source Code: [View Repository](https://github.com/tolanny-studio/tasky)
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 📈 QtechAI – Stock Price Simulator
 
